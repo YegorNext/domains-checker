@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|c:\\users\\user\\desktop\\domain-checker\\webapplication1\\controllers\\domaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|solutionrelative:controllers\\domaincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|c:\\users\\user\\desktop\\domain-checker\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|c:\\users\\user\\desktop\\domain-checker\\webapplication1\\services\\httpschecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|solutionrelative:services\\httpschecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|c:\\users\\user\\desktop\\domain-checker\\webapplication1\\services\\ihttpschecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|solutionrelative:services\\ihttpschecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|c:\\users\\user\\desktop\\domain-checker\\webapplication1\\services\\httpscheckresult.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0129FCF9-2640-48A4-9906-67510B1456F3}|WebApplication1.csproj|solutionrelative:services\\httpscheckresult.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 291,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:59:30.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HttpsChecker.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\HttpsChecker.cs",
+              "RelativeDocumentMoniker": "Services\\HttpsChecker.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\HttpsChecker.cs",
+              "RelativeToolTip": "Services\\HttpsChecker.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:56:15.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DomainController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Controllers\\DomainController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DomainController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Controllers\\DomainController.cs",
+              "RelativeToolTip": "Controllers\\DomainController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:54:31.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HttpsCheckResult.cs.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\HttpsCheckResult.cs.cs",
+              "RelativeDocumentMoniker": "Services\\HttpsCheckResult.cs.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\HttpsCheckResult.cs.cs",
+              "RelativeToolTip": "Services\\HttpsCheckResult.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:57:22.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IHttpsChecker.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\IHttpsChecker.cs",
+              "RelativeDocumentMoniker": "Services\\IHttpsChecker.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\domain-checker\\WebApplication1\\Services\\IHttpsChecker.cs",
+              "RelativeToolTip": "Services\\IHttpsChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:57:17.567Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
